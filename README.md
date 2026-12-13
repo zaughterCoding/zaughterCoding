@@ -65,6 +65,15 @@
 | 🌙 [**Yorushika Archive**](https://github.com/zaughterCoding/YorushikaArchive) | 🔗 **[yorushika.zaughter.me](https://yorushika.zaughter.me)**<br>An interactive literature & music museum for Yorushika (2017–2026, 118 songs). Six exhibition halls, each era told through its own physical medium — 35mm film strip, Swedish map & letters, flippable cassette, lantern-slide gallery, red-ink manuscript, and a vinyl turntable. Plus a cross-era motif star map, A/B listening for re-recorded songs, ⌘K archive search, and a gapless global player with live spectrum<br>为ヨルシカ打造的交互式文学与音乐虚拟博物馆：六间展厅对应六个时代，分别以胶片、瑞典地图书信、双面卡带、幻灯画廊、朱笔原稿与黑胶唱机呈现；附全宇宙意象星图、重录曲 A/B 对比听、全站检索与跨展厅播放器 | `React 19` `TypeScript` `Vite` `MapLibre` `Web Audio` |
 | 📱 [**zzz-phonebox-style**](https://github.com/zaughterCoding/zzz-phonebox-style) | Turns a spare landscape Android phone into a ZZZ-inspired AI-workstation side screen: 4 full-screen PhoneBox pages tracking Gemini / GPT / Claude quotas as HP & energy bars, a NetEase Cloud Music record shop, and a live AI task board. Zero-dependency Python bridge with graceful fallback<br>把闲置横屏安卓手机变成「绝区零」风格的 AI 工作站副屏：4 页全屏 PhoneBox 主题，以血条/能量条监控 Gemini / GPT / Claude 额度，内置网易云音像店与 AI 委托任务板；零依赖 Python 桥接，离线优雅降级 | `Python` `JavaScript` `HTML/CSS` `ADB` |
 
+### 🧠 Learning & Interview Prep
+
+> Agent Skills distilled from my own study workflow — turning passive reading into active recall.<br>把我自己的复习方法沉淀成 Agent Skills：从「看过」到「能讲出来」。
+
+| Project | What it does | Stack |
+|---|---|---|
+| 🔁 [**InterviewRecall**](https://github.com/zaughterCoding/InterviewRecall) | Active-recall second-pass review for Java backend interviews, built on JavaGuide. It audits your résumé and project code first, then asks questions grounded in your real classes and methods. You answer from memory; it keeps your own words, marks the mistakes, and rewrites them into a speakable answer (30-second + extended), with spaced review on day 1/3/7<br>基于 JavaGuide 的 Java 后端八股二轮复习：先审查简历和项目代码，按你项目里真实的类和方法出题拷打；你合上资料口述，AI 保留原话、纠错，再顺着你的思路整理成 30 秒口述版，并按第 1/3/7 天间隔复习 | `Agent Skills` `Claude Code` `Codex` `ChatGPT` |
+| 🔥 [**InterviewGrill**](https://github.com/zaughterCoding/InterviewGrill) | Turns interview write-ups from Xiaohongshu, Nowcoder and more into a deduplicated question bank: organized by topic with frequency counts, and by post to replay each real interview. Then grills you closed-book in batches, grades every answer ✅ 🟡 ❌, and keeps a 30-second spoken answer; weak ones come back in review rounds, most frequent first<br>面经真题拷打：把小红书、牛客等平台的面经帖拆成去重真题库，按知识点统计出现频次、按帖子还原面试现场；再分批闭卷作答、逐题批改，答案整理成 30 秒口述版，没答好的按频次优先进入复习轮 | `Agent Skills` `Claude Code` `Codex` `ChatGPT` |
+
 ### 📊 GitHub Stats
 
 <p align="center">
