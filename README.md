@@ -52,12 +52,18 @@
 |---|---|---|
 | 🛒 [**OrderWeave**](https://github.com/zaughterCoding/OrderWeave) | Stateful multi-agent retail support agent: verifies identity, then executes order changes via two-phase confirmed writes. τ²-bench retail pass^1 **0.822**, 0 unconfirmed writes in 503 | `LangGraph` `MCP` `Python` |
 | 🧩 [**Tessera AI Platform**](https://github.com/zaughterCoding/Tessera-AI-Platform) | AI creation platform with flash-sale credit packs and fair-scheduled image generation: no-oversell campaigns, ledger-grade credit accounting, AIMD adaptive concurrency, outbox messaging, five-layer caching. Light-user P95 queue wait **62.5s → 1.8s** | `Spring Boot 4` `Next.js 16` `Redis` `RocketMQ` `Docker` |
-| 📱 [**zzz-phonebox-style**](https://github.com/zaughterCoding/zzz-phonebox-style) | Turns a spare landscape Android phone into a ZZZ-inspired AI-workstation side screen: 4 full-screen PhoneBox pages tracking Gemini / GPT / Claude quotas as HP & energy bars, a NetEase Cloud Music record shop, and a live AI task board. Zero-dependency Python bridge with graceful fallback<br>把闲置横屏安卓手机变成「绝区零」风格的 AI 工作站副屏：4 页全屏 PhoneBox 主题，以血条/能量条监控 Gemini / GPT / Claude 额度，内置网易云音像店与 AI 委托任务板；零依赖 Python 桥接，离线优雅降级 | `Python` `JavaScript` `HTML/CSS` `ADB` |
 | 📄 [**AI-Paper-QA**](https://github.com/zaughterCoding/AI-Paper-QA) | Production-style paper QA backend with an evaluation harness for grounded RAG retrieval | `FastAPI` `pgvector` `Python` |
 | ✍️ [**Chinese Handwriting Assessment**](https://github.com/zaughterCoding/Automatic-Chinese-Handwriting-Quality-Assessment-with-VLMs) | Handwriting quality scoring & feedback with Qwen2.5-VL, LoRA, and skeleton-enhanced preprocessing | `Qwen2.5-VL` `LoRA` `PyTorch` |
 | 🖼️ [**md2pic**](https://github.com/zaughterCoding/md2pic) | Turn Markdown notes into multi-column images for social media — code, tables, Mermaid, live preview | `JavaScript` |
 | 🐋 [**Deepseek-Whale-Desk**](https://github.com/zaughterCoding/Deepseek-Whale-Desk) | Desktop pet showing DeepSeek quota, peak hours, and Codex usage limits in real time | `Rust` |
 | 📔 [**DiaryLens**](https://github.com/zaughterCoding/DiaryLens) | Turn your diary into an interactive timeline with your own LLM API — tasks, habits, mood & weekly reviews. Fully client-side, data stays in your browser | `TypeScript` `Vite` `LLM API` |
+
+### 🎨 Hobby Projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| 🌙 [**Yorushika Archive**](https://github.com/zaughterCoding/YorushikaArchive) | 🔗 **[yorushika.zaughter.me](https://yorushika.zaughter.me)**<br>An interactive literature & music museum for Yorushika (2017–2026, 118 songs). Six exhibition halls, each era told through its own physical medium — 35mm film strip, Swedish map & letters, flippable cassette, lantern-slide gallery, red-ink manuscript, and a vinyl turntable. Plus a cross-era motif star map, A/B listening for re-recorded songs, ⌘K archive search, and a gapless global player with live spectrum<br>为ヨルシカ打造的交互式文学与音乐虚拟博物馆：六间展厅对应六个时代，分别以胶片、瑞典地图书信、双面卡带、幻灯画廊、朱笔原稿与黑胶唱机呈现；附全宇宙意象星图、重录曲 A/B 对比听、全站检索与跨展厅播放器 | `React 19` `TypeScript` `Vite` `MapLibre` `Web Audio` |
+| 📱 [**zzz-phonebox-style**](https://github.com/zaughterCoding/zzz-phonebox-style) | Turns a spare landscape Android phone into a ZZZ-inspired AI-workstation side screen: 4 full-screen PhoneBox pages tracking Gemini / GPT / Claude quotas as HP & energy bars, a NetEase Cloud Music record shop, and a live AI task board. Zero-dependency Python bridge with graceful fallback<br>把闲置横屏安卓手机变成「绝区零」风格的 AI 工作站副屏：4 页全屏 PhoneBox 主题，以血条/能量条监控 Gemini / GPT / Claude 额度，内置网易云音像店与 AI 委托任务板；零依赖 Python 桥接，离线优雅降级 | `Python` `JavaScript` `HTML/CSS` `ADB` |
 
 ### 📊 GitHub Stats
 
