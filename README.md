@@ -46,17 +46,26 @@
   <img src="https://img.shields.io/badge/Tauri-24C8DB?style=for-the-badge&logo=tauri&logoColor=white" />
 </p>
 
+### 🌐 Live Sites
+
+| Site | What it is | Link |
+|---|---|---|
+| 🌙 **Yorushika Archive** | An interactive literature & music museum for Yorushika<br>ヨルシカ（夜鹿）交互式文学与音乐虚拟博物馆 | 🔗 [yorushika.zaughter.me](https://yorushika.zaughter.me) |
+| ⚒️ **OfferForge** | Local-first interview-prep workspace with AI-checked answers<br>本地优先的求职备战工作台，AI 按得分点批改作答 | 🔗 [offerlib.pages.dev](https://offerlib.pages.dev) |
+| 📔 **DiaryLens** | Turn your diary into an interactive timeline<br>把日记变成可交互的时间轴 | 🔗 [zaughtercoding.github.io/DiaryLens](https://zaughtercoding.github.io/DiaryLens/) |
+| 🧩 **Tessera Flow Animations** | Interactive animations of how Tessera AI Platform works inside<br>Tessera AI 创作平台核心链路的交互动画演示 | 🔗 [English](https://zaughtercoding.github.io/Tessera-AI-Platform/flow-animations/?lang=en) · [中文](https://zaughtercoding.github.io/Tessera-AI-Platform/flow-animations/?lang=zh) |
+
 ### 🚀 Featured Projects
 
 | Project | What it does | Stack |
 |---|---|---|
-| 🛒 [**OrderWeave**](https://github.com/zaughterCoding/OrderWeave) | Stateful multi-agent retail support agent: verifies identity, then executes order changes via two-phase confirmed writes. τ²-bench retail pass^1 **0.822**, 0 unconfirmed writes in 503 | `LangGraph` `MCP` `Python` |
-| 🧩 [**Tessera AI Platform**](https://github.com/zaughterCoding/Tessera-AI-Platform) | AI creation platform with flash-sale credit packs and fair-scheduled image generation: no-oversell campaigns, ledger-grade credit accounting, AIMD adaptive concurrency, outbox messaging, five-layer caching. Light-user P95 queue wait **62.5s → 1.8s** | `Spring Boot 4` `Next.js 16` `Redis` `RocketMQ` `Docker` |
-| 📄 [**AI-Paper-QA**](https://github.com/zaughterCoding/AI-Paper-QA) | Production-style paper QA backend with an evaluation harness for grounded RAG retrieval | `FastAPI` `pgvector` `Python` |
-| ✍️ [**Chinese Handwriting Assessment**](https://github.com/zaughterCoding/Automatic-Chinese-Handwriting-Quality-Assessment-with-VLMs) | Handwriting quality scoring & feedback with Qwen2.5-VL, LoRA, and skeleton-enhanced preprocessing | `Qwen2.5-VL` `LoRA` `PyTorch` |
-| 🖼️ [**md2pic**](https://github.com/zaughterCoding/md2pic) | Turn Markdown notes into multi-column images for social media — code, tables, Mermaid, live preview | `JavaScript` |
-| 🐋 [**Deepseek-Whale-Desk**](https://github.com/zaughterCoding/Deepseek-Whale-Desk) | Desktop pet showing DeepSeek quota, peak hours, and Codex usage limits in real time | `Rust` |
-| 📔 [**DiaryLens**](https://github.com/zaughterCoding/DiaryLens) | Turn your diary into an interactive timeline with your own LLM API — tasks, habits, mood & weekly reviews. Fully client-side, data stays in your browser | `TypeScript` `Vite` `LLM API` |
+| 🛒 [**OrderWeave**](https://github.com/zaughterCoding/OrderWeave) | Stateful multi-agent retail support agent: verifies identity, then executes order changes via two-phase confirmed writes. τ²-bench retail pass^1 **0.822**, 0 unconfirmed writes in 503<br>有状态的多 Agent 零售客服：先核验身份，再经两阶段确认执行订单变更。τ²-bench retail pass^1 达 **0.822**，503 次写入中未确认写入为 0 | `LangGraph` `MCP` `Python` |
+| 🧩 [**Tessera AI Platform**](https://github.com/zaughterCoding/Tessera-AI-Platform) | AI creation platform with flash-sale credit packs and fair-scheduled image generation: no-oversell campaigns, ledger-grade credit accounting, AIMD adaptive concurrency, outbox messaging, five-layer caching. Light-user P95 queue wait **62.5s → 1.8s**<br>AI 创作平台：限量抢购点数包 + 公平调度的图片生成。活动不超卖、账本级点数核算、AIMD 自适应并发、Outbox 消息、五层缓存；轻度用户 P95 排队时间 **62.5s → 1.8s** | `Spring Boot 4` `Next.js 16` `Redis` `RocketMQ` `Docker` |
+| 📄 [**AI-Paper-QA**](https://github.com/zaughterCoding/AI-Paper-QA) | Production-style paper QA backend with an evaluation harness for grounded RAG retrieval<br>生产级分层设计的论文问答后端：基于 RAG 检索原文作答，并自带检索效果评测框架 | `FastAPI` `pgvector` `Python` |
+| ✍️ [**Chinese Handwriting Assessment**](https://github.com/zaughterCoding/Automatic-Chinese-Handwriting-Quality-Assessment-with-VLMs) | Handwriting quality scoring & feedback with Qwen2.5-VL, LoRA, and skeleton-enhanced preprocessing<br>中文硬笔书写质量评估：基于 Qwen2.5-VL 与 LoRA 微调，结合骨架增强预处理，自动评定等级并生成文字评语 | `Qwen2.5-VL` `LoRA` `PyTorch` |
+| 🖼️ [**md2pic**](https://github.com/zaughterCoding/md2pic) | Turn Markdown notes into multi-column images for social media — code, tables, Mermaid, live preview<br>把 Markdown 笔记排成多栏图片，方便发到小红书、朋友圈等平台；支持代码、表格、Mermaid 与实时预览 | `JavaScript` |
+| 🐋 [**Deepseek-Whale-Desk**](https://github.com/zaughterCoding/Deepseek-Whale-Desk) | Desktop pet showing DeepSeek quota, peak hours, and Codex usage limits in real time<br>趴在桌面上的鲸鱼娘桌宠：实时显示 DeepSeek 余额、峰谷时段与 Codex 剩余额度 | `Rust` |
+| 📔 [**DiaryLens**](https://github.com/zaughterCoding/DiaryLens) | Turn your diary into an interactive timeline with your own LLM API — tasks, habits, mood & weekly reviews. Fully client-side, data stays in your browser<br>用你自己的大模型 API 把日记变成可交互的时间轴：任务、习惯、状态曲线与周报；纯前端运行，数据只存在你的浏览器里 | `TypeScript` `Vite` `LLM API` |
 
 ### 🎨 Hobby Projects
 
