@@ -52,8 +52,6 @@
 |---|---|---|
 | 🌙 **Yorushika Archive** | An interactive literature & music museum for Yorushika<br>ヨルシカ（夜鹿）交互式文学与音乐虚拟博物馆 | 🔗 [yorushika.zaughter.me](https://yorushika.zaughter.me) |
 | ⚒️ **OfferForge** | Local-first interview-prep workspace with AI-checked answers<br>本地优先的求职备战工作台，AI 按得分点批改作答 | 🔗 [offerlib.pages.dev](https://offerlib.pages.dev) |
-| 📔 **DiaryLens** | Turn your diary into an interactive timeline<br>把日记变成可交互的时间轴 | 🔗 [zaughtercoding.github.io/DiaryLens](https://zaughtercoding.github.io/DiaryLens/) |
-| 🧩 **Tessera Flow Animations** | Interactive animations of how Tessera AI Platform works inside<br>Tessera AI 创作平台核心链路的交互动画演示 | 🔗 [English](https://zaughtercoding.github.io/Tessera-AI-Platform/flow-animations/?lang=en) · [中文](https://zaughtercoding.github.io/Tessera-AI-Platform/flow-animations/?lang=zh) |
 
 ### 🚀 Featured Projects
 
