@@ -50,6 +50,7 @@
 
 | Site | What it is | Link |
 |---|---|---|
+| 🎮 **Bagu Survivors（八股幸存者）** | A survival game that turns technical interview questions into gameplay<br>将计算机面试八股知识融入生存闯关玩法，边玩边复习 | 🔗 [bagu.zaughter.me](https://bagu.zaughter.me) |
 | 🌙 **Yorushika Archive** | An interactive literature & music museum for Yorushika<br>ヨルシカ（夜鹿）交互式文学与音乐虚拟博物馆 | 🔗 [yorushika.zaughter.me](https://yorushika.zaughter.me) |
 | ⚒️ **OfferForge** | Local-first interview-prep workspace with AI-checked answers<br>本地优先的求职备战工作台，AI 按得分点批改作答 | 🔗 [offerlib.pages.dev](https://offerlib.pages.dev) |
 
